@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html>
+<head><style>body { font-family: sans-serif; padding: 20px; }</style></head>
+<body>
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Izabelly Iasmym | Estética de Luxo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #d4af37;
+            --light-gold: #f4e0af;
+            --dark: #0a0a0a;
+            --glass: rgba(255, 255, 255, 0.05);
+        }
+
+        body { 
+            background-color: var(--dark); 
+            color: #fff; 
+            font-family: 'Montserrat', sans-serif; 
+            margin: 0; 
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        header {
+            text-align: center;
+            padding: 80px 20px;
+            background: linear-gradient(to bottom, rgba(212, 175, 55, 0.1), transparent);
+        }
+
+        h1 { font-size: 2.5rem; color: var(--gold); letter-spacing: 5px; text-transform: uppercase; margin-bottom: 10px; }
+        .subtitle { font-weight: 300; opacity: 0.8; font-size: 1.1rem; }
+
+        .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+
+        /* Grid de Serviços com Efeito 3D */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            perspective: 1000px;
+        }
+
+        .card {
+            background: var(--glass);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            border-radius: 20px;
+            padding: 20px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+            transform-style: preserve-3d;
+        }
+
+        .card:hover {
+            transform: translateY(-15px) rotateX(10deg) rotateY(5deg);
+            border-color: var(--gold);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.6);
+        }
+
+        .card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 15px;
+            transition: 0.5s;
+        }
+
+        .card:hover img { transform: translateZ(30px) scale(1.05); }
+
+        .card h3 { color: var(--gold); margin: 20px 0 10px; font-size: 1.2rem; }
+
+        .btn-agendar {
+            display: inline-block;
+            padding: 10px 25px;
+            border: 1px solid var(--gold);
+            color: var(--gold);
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+
+        .btn-agendar:hover { background: var(--gold); color: #000; font-weight: bold; }
+
+        /* Seção Localização */
+        .location {
+            margin-top: 80px;
+            padding: 40px;
+            background: var(--glass);
+            border-radius: 30px;
+            text-align: center;
+        }
+
+        .map-container {
+            margin-top: 30px;
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid var(--gold);
+            height: 400px;
+        }
+
+        /* WhatsApp Flutuante */
+        .wpp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #25d366;
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+            z-index: 1000;
+            transition: 0.3s;
+        }
+
+        .wpp-float:hover { transform: scale(1.1) rotate(10deg); }
+        .wpp-float svg { fill: white; width: 35px; }
+
+        footer { text-align: center; padding: 60px; opacity: 0.5; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Studio Izabelly Iasmym</h1>
+    <p class="subtitle">"Os olhos são o espelho da alma, dê a eles o destaque que merecem"</p>
+</header>
+
+<div class="container">
+    <div class="services-grid">
+        <div class="card">
+            <img src="https://media.istockphoto.com/id/1674494209/pt/foto/attractive-woman-getting-a-microblading-brow-service.jpg?s=612x612&w=0&k=20&c=h7kZJavq2WoluviwLRN2ENFxSQVZg_oEz9sa4KXGiNw=">
+            <h3>Design de Sobrancelhas</h3>
+            <a href="https://wa.me/5561995708103" class="btn-agendar">AGENDAR AGORA</a>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1589710751893-f9a6770ad71b?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8RXh0ZW5zJUMzJUEzbyUyMGRlJTIwQyVDMyVBRGxpb3N8ZW58MHx8MHx8fDA%3D">
+            <h3>Extensão de Cílios</h3>
+            <a href="https://wa.me/5561995708103" class="btn-agendar">AGENDAR AGORA</a>
+        </div>
+
+        <div class="card">
+            <img src="https://media.istockphoto.com/id/1345990978/pt/foto/beautician-is-applying-permanent-make-up.webp?a=1&b=1&s=612x612&w=0&k=20&c=cvndR7EK633STod9noSJZCb1qP0mxRf9mFgXszCPSrI=">
+            <h3>Micropigmentação de Sobrancelhas</h3>
+            <a href="https://wa.me/5561995708103" class="btn-agendar">AGENDAR AGORA</a>
+        </div>
+
+        <div class="card">
+            <img src="https://media.istockphoto.com/id/1427970079/pt/foto/young-woman-undergoing-procedure-of-permanent-lip-makeup-in-tattoo-salon-closeup.webp?a=1&b=1&s=612x612&w=0&k=20&c=1DS0TL9V7L63JG64nodFqV-WCmuVJvJJUUmCuq8OkuQ=">
+            <h3>Micropigmentação Labial</h3>
+            <a href="https://wa.me/5561995708103" class="btn-agendar">AGENDAR AGORA</a>
+        </div>
+
+        <div class="card">
+            <img src="https://media.istockphoto.com/id/1447246747/pt/foto/make-up-artist-makes-the-procedure-of-lamination-and-dyeing-of-eyelashes-to-a-beautiful-woman.webp?a=1&b=1&s=612x612&w=0&k=20&c=H3kXOXrfgLZuZWWjio9LCfO2DeZ0elmAqsukdgDWr2g=">
+            <h3>Lash Lifting</h3>
+            <a href="https://wa.me/5561995708103" class="btn-agendar">AGENDAR AGORA</a>
+        </div>
+
+        <div class="card">
+            <img src="https://media.istockphoto.com/id/1337493201/pt/foto/cosmetic-procedure-for-laminating-eyebrows.webp?a=1&b=1&s=612x612&w=0&k=20&c=tH0EkXny8dqANWvGfq_mtHrC0bg__R3zy51JEcNhTdI=">
+            <h3>Brow Lamination</h3>
+            <a href="https://wa.me/5561995708103" class="btn-agendar">AGENDAR AGORA</a>
+        </div>
+
+        <div class="card">
+            <img src="https://media.istockphoto.com/id/1210999199/pt/foto/lip-threading-in-action-hair-removal-of-upper-lip.webp?a=1&b=1&s=612x612&w=0&k=20&c=grQmD7eRLPaoGhE-64fTWM1p7EVwHk6lRlWWmH5S4HU=">
+            <h3>Epilação Egípcia Facial</h3>
+            <a href="https://wa.me/5561995708103" class="btn-agendar">AGENDAR AGORA</a>
+        </div>
+
+        <div class="card">
+            <img src="https://media.istockphoto.com/id/2228937523/pt/foto/close-up-of-a-dermaplaning-procedure-exfoliating-the-skin-and-removing-facial-hair-performed.webp?a=1&b=1&s=612x612&w=0&k=20&c=vZ3x_29YzpPUEpZl74Cce2frSGhB5SyF0XVNYYjkJLs=">
+            <h3>Dermaplaning</h3>
+            <a href="https://wa.me/5561995708103" class="btn-agendar">AGENDAR AGORA</a>
+        </div>
+    </div>
+
+    <div class="location">
+        <h2>Onde Estamos</h2>
+        <p>📍 Parque Estrela Dalva VI, Novo Gama - GO (Próximo a Valparaíso)</p>
+        <div class="map-container">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3835.656258414414!2d-48.0413054!3d-16.0313889!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9359864c8fb577e7%3A0xc51cc507418e744b!2sStudio%20Izabelly%20Iasmym!5e0!3m2!1spt-BR!2sbr!4v1700000000000" 
+                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+            </iframe>
+        </div>
+    </div>
+</div>
+
+<a href="https://wa.me/5561995708103" class="wpp-float" target="_blank">
+    <svg viewBox="0 0 448 512"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-5.5-2.8-23.2-8.5-44.2-27.1-16.4-14.6-27.4-32.7-30.6-38.2-3.2-5.6-.3-8.6 2.5-11.3 2.5-2.5 5.6-6.5 8.3-9.7 2.8-3.3 3.7-5.5 5.5-9.3 1.9-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 13.2 5.8 23.5 9.2 31.5 11.8 13.3 4.2 25.4 3.6 35 2.2 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+</a>
+
+<footer>
+    <p>Studio Izabelly Iasmym - Novo Gama, GO</p>
+    <p>© 2024 Design por IA. Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
+<script>// Escreva seu JS aqui</script>
+</body>
+</html>
